@@ -1,49 +1,82 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.5.1 (Python 3.13.17 on win32)" generated="2026-11-24T12:27:30.083371" rpa="false" schemaversion="5">
-<suite id="s1" name="TC 01" source="C:\Users\prade\PycharmProjects\AutomationProject\TestCases\TC_01.robot">
-<test id="s1-t1" name="LoginTest" line="11">
+<robot generator="Robot 7.5.1 (Python 3.13.17 on win32)" generated="2026-12-04T22:28:10.064568" rpa="false" schemaversion="5">
+<suite id="s1" name="AutomationProject" source="C:\Users\prade\PycharmProjects\AutomationProject">
+<suite id="s1-s1" name="TestCases" source="C:\Users\prade\PycharmProjects\AutomationProject\TestCases">
+<suite id="s1-s1-s1" name="JavascriptExecutor" source="C:\Users\prade\PycharmProjects\AutomationProject\TestCases\JavascriptExecutor.robot">
+<test id="s1-s1-s1-t1" name="TestingInputBox" line="10">
 <kw name="Open Browser" owner="SeleniumLibrary">
-<msg time="2026-11-24T12:27:30.599667" level="INFO">Opening browser 'chrome' to base url 'https://adactinhotelapp.com/'.</msg>
+<msg time="2026-12-04T22:28:10.540064" level="INFO">Opening browser 'Chrome' to base url 'https://adactinhotelapp.com/'.</msg>
 <arg>${url}</arg>
 <arg>${browser}</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-11-24T12:27:30.599417" elapsed="5.474467"/>
+<status status="PASS" start="2026-12-04T22:28:10.539761" elapsed="3.181439"/>
 </kw>
 <kw name="Maximize Browser Window" owner="SeleniumLibrary">
 <doc>Maximizes current browser window.</doc>
-<status status="PASS" start="2026-11-24T12:27:36.074419" elapsed="0.029003"/>
+<status status="PASS" start="2026-12-04T22:28:13.726989" elapsed="0.038731"/>
 </kw>
-<kw name="logIntoApplication">
+<kw name="Title Should Be" owner="SeleniumLibrary">
+<msg time="2026-12-04T22:28:13.776771" level="INFO">Page title is 'Adactin.com - Hotel Reservation System'.</msg>
+<arg>Adactin.com - Hotel Reservation System</arg>
+<doc>Verifies that the current page title equals ``title``.</doc>
+<status status="PASS" start="2026-12-04T22:28:13.766775" elapsed="0.010192"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-12-04T22:28:13.778263" level="INFO">${input_text} = //input[@id='username']</msg>
+<var>${input_text}</var>
+<arg>//input[@id='username']</arg>
+<doc>Returns the given values which can then be assigned to a variable.</doc>
+<status status="PASS" start="2026-12-04T22:28:13.777510" elapsed="0.000822"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2026-12-04T22:28:13.807060" level="INFO">Element '//input[@id='username']' is displayed.</msg>
+<arg>${input_text}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-04T22:28:13.778813" elapsed="0.028363"/>
+</kw>
+<kw name="Element Should Be Enabled" owner="SeleniumLibrary">
+<arg>${input_text}</arg>
+<doc>Verifies that element identified by ``locator`` is enabled.</doc>
+<status status="PASS" start="2026-12-04T22:28:13.807935" elapsed="0.029306"/>
+</kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-11-24T12:27:36.104912" level="INFO">Typing text 'pradeep2000' into text field '//input[@id="username"]'.</msg>
-<arg>//input[@id="username"]</arg>
+<msg time="2026-12-04T22:28:13.839509" level="INFO">Typing text 'pradeep2000' into text field '//input[@id='username']'.</msg>
+<arg>${input_text}</arg>
 <arg>pradeep2000</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-24T12:27:36.104488" elapsed="0.089024"/>
+<status status="PASS" start="2026-12-04T22:28:13.838395" elapsed="0.148309"/>
 </kw>
-<kw name="Input Password" owner="SeleniumLibrary">
-<msg time="2026-11-24T12:27:36.194232" level="INFO">Typing password into text field '//input[@id="password"]'.</msg>
-<msg time="2026-11-24T12:27:36.221811" level="INFO">Temporally setting log level to: NONE</msg>
-<arg>//input[@id="password"]</arg>
-<arg>CJ8S2F</arg>
-<doc>Types the given password into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-24T12:27:36.193780" elapsed="0.061277"/>
-</kw>
-<kw name="Click Element" owner="SeleniumLibrary">
-<msg time="2026-11-24T12:27:36.255483" level="INFO">Clicking element '//input[@type='Submit']'.</msg>
+<kw name="Get WebElement" owner="SeleniumLibrary">
+<msg time="2026-12-04T22:28:14.001629" level="INFO">${submitElement} = &lt;selenium.webdriver.remote.webelement.WebElement (session="b52d628c39f69b857b842b77c1f7bbc9", element="f.AACEECAC5007E9FAC67C6ED441F2111B.d.B56C8EF197FA7E69408D26EF28A0A2CE.e.5")&gt;</msg>
+<var>${submitElement}</var>
 <arg>//input[@type='Submit']</arg>
-<doc>Click the element identified by ``locator``.</doc>
-<status status="PASS" start="2026-11-24T12:27:36.255252" elapsed="1.038031"/>
+<doc>Returns the first WebElement matching the given ``locator``.</doc>
+<status status="PASS" start="2026-12-04T22:28:13.988364" elapsed="0.013426"/>
 </kw>
-<status status="PASS" start="2026-11-24T12:27:36.103854" elapsed="1.189604"/>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2026-12-04T22:28:14.003310" level="INFO">Executing JavaScript:
+arguments[0].click()
+By using argument:
+'&lt;selenium.webdriver.remote.webelement.WebElement (session="b52d628c39f69b857b842b77c1f7bbc9", element="f.AACEECAC5007E9FAC67C6ED441F2111B.d.B56C8EF197FA7E69408D26EF28A0A2CE.e.5")&gt;'</msg>
+<arg>arguments[0].click()</arg>
+<arg>ARGUMENTS</arg>
+<arg>${submitElement}</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2026-12-04T22:28:14.002821" elapsed="0.011079"/>
 </kw>
-<kw name="Close Browser" owner="SeleniumLibrary">
-<doc>Closes the current browser.</doc>
-<status status="PASS" start="2026-11-24T12:27:37.293628" elapsed="2.177163"/>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-04T22:28:19.015923" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-04T22:28:14.014545" elapsed="5.001645"/>
 </kw>
-<status status="PASS" start="2026-11-24T12:27:30.598456" elapsed="8.872958"/>
+<status status="PASS" start="2026-12-04T22:28:10.538576" elapsed="8.478440"/>
 </test>
-<status status="PASS" start="2026-11-24T12:27:30.084820" elapsed="9.387802"/>
+<status status="PASS" start="2026-12-04T22:28:10.122049" elapsed="8.899824"/>
+</suite>
+<status status="PASS" start="2026-12-04T22:28:10.120108" elapsed="8.908754"/>
+</suite>
+<status status="PASS" start="2026-12-04T22:28:10.066592" elapsed="8.964404"/>
 </suite>
 <statistics>
 <total>
@@ -52,9 +85,12 @@
 <tag>
 </tag>
 <suite>
-<stat name="TC 01" id="s1" pass="1" fail="0" skip="0">TC 01</stat>
+<stat name="AutomationProject" id="s1" pass="1" fail="0" skip="0">AutomationProject</stat>
+<stat name="TestCases" id="s1-s1" pass="1" fail="0" skip="0">AutomationProject.TestCases</stat>
+<stat name="JavascriptExecutor" id="s1-s1-s1" pass="1" fail="0" skip="0">AutomationProject.TestCases.JavascriptExecutor</stat>
 </suite>
 </statistics>
 <errors>
+<msg time="2026-12-04T22:28:10.031808" level="WARN">Error in file 'C:\Users\prade\PycharmProjects\AutomationProject\Resources\resources.robot' on line 12: The '[Return]' setting is deprecated. Use the 'RETURN' statement instead.</msg>
 </errors>
 </robot>
